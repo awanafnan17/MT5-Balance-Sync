@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MT5 Balance Sync</string>
+    <string name="sync_now">SYNC NOW</string>
+    <string name="run_device_check">RUN DEVICE CHECK</string>
+    <string name="diagnostics">DIAGNOSTICS</string>
+    <string name="settings">SETTINGS</string>
+    <string name="export_support_report">EXPORT SUPPORT REPORT</string>
+    <string name="status_ready">READY</string>
+    <string name="status_warning">READY WITH WARNINGS</string>
+    <string name="status_not_ready">NOT READY</string>
+</resources>
